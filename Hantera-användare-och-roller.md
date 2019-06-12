@@ -14,8 +14,8 @@ För att skapa och hantera användarkonton behöver du ha en roll som tillåter 
 Innan nya användarkonton skapas bör du ställa dig i den mapp som du vill ge användaren åtkomst till. (Hur du ger användare åtkomst till flera separata mappar beskrivs i avsnitt XX.)
 Nya användare skapas genom knappen skapa användare. Detta öppnar en dialogruta med en rad inställningar.
 
-![image](https://user-images.githubusercontent.com/262940/59353994-7dc65600-8d24-11e9-9bce-60a397d8f38f.png)
-Figur 30
+![Sidan för att lägga till nya och hantera befintliga användare.](https://user-images.githubusercontent.com/262940/59353994-7dc65600-8d24-11e9-9bce-60a397d8f38f.png)
+
 
 Några fält förtydligas nedan.
 * Användarnamn: Detta är det namn som används för att logga in. Det kan eventuellt tas fram gemensamma rekommendationer för användarnamn i ett senare skede.
