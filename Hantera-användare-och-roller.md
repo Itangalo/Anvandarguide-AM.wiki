@@ -31,5 +31,28 @@ Därefter kan man spara och stänga dialogrutan.
 #### Tips
 > För att ändra inställningar för en användare, exempelvis vilka roller hen har, kan man använda uppdatera i åtgärdsmenyn för användaren. Det öppnar samma dialogruta som när an-vändare skapas.
 
+## Att tilldela befintliga användare behörigheter i annan mapp
+För att ge en användare åtkomst till flera olika mappar behöver man gå till re-spektive mapp. Under fliken användare och underfliken användare finns en knapp tilldela användare ovanför listan med de användare som redan har åt-komst till mappen. Knappen används för att hitta fler användare och ge dem åtkomst. När du klickar på den en dialogruta med val uppdelade i två flikar.
+
+* Tilldela användare: Här syns en lista över alla användare som man kan ge behörigheter. Det går att välja flera i taget.
+* Roller: Här syns alla roller man kan tilldela.
+
+För att ge användare åtkomst till den valda mappen markerar du berörda använ-dare, de roller de ska ges (för denna mapp och dess undermappar) och klickar på knappen tilldela.
+
+## Att ta bort användarkonton eller åtkomst till mappar
+För att ta bort en användares åtkomst till en mapp behöver du först markera den mapp där användaren gavs en roll. (Det går alltså inte att ta bort åtkomst från specifika undermappar.) Vilken mapp detta är står i kolumnen group i användarlistan.
+
+I åtgärdsmenyn i användarlistan finns alternativet ta bort, vilket tar bort alla roller som användaren givits i mappen. Detta betyder också att mappen inte längre kommer att synas för användaren, om inte hen har getts åtkomst till någon över-liggande mapp (exempelvis med någon mindre omfattande roll).
+
+#### OBS
+> Innan åtkomsten tas bort visas en varningsruta, som bland annat säger att användarnamnet inte kan återanvändas. Detta beror på att själva användarkontot fortfarande finns kvar – det är bara åtkomsten till den relevanta mappen som tas bort.
+
+Om ett användarkonto inte har någon tilldelad roll i någon mapp går det inte längre att logga in med kontot – istället visas ett felmeddelande som säger att kontot har tagits bort. Själva kontot är emellertid kvar, och om det i framtiden skulle tilldelas en roll i någon mapp kan det användas för att logga in igen.
+
+#### OBS
+> I skrivande stund är det oklart om det går att ta bort användarkonton från Assessment Master utan ingrepp från platt-formsleverantören. Det är också oklart om detta är förenligt med GDPR.
+
+
+
 # Taggning
 #Användare
