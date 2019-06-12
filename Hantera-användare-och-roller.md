@@ -31,4 +31,5 @@ Därefter kan man spara och stänga dialogrutan.
 #### Tips
 > För att ändra inställningar för en användare, exempelvis vilka roller hen har, kan man använda uppdatera i åtgärdsmenyn för användaren. Det öppnar samma dialogruta som när an-vändare skapas.
 
-{{Användare}}
+# Taggning
+#Användare
